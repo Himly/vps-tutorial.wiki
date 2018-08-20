@@ -119,7 +119,5 @@ estimated      #预估使用量
 ```
 
 ## 6. 参考链接
-1.1 张柯宇：https://www.cnblogs.com/zhangkeyu/p/6657733.html
-1.2 VPS侦探：https://www.vpser.net/manage/vnstat.html
-1.3 91yun：https://www.91yun.co/archives/3363
-1.4 烧饼：https://sb.sb/blog/debian-install-vnstat
+6.1 张柯宇：https://www.cnblogs.com/zhangkeyu/p/6657733.html<br>
+6.2 烧饼：https://sb.sb/blog/debian-install-vnstat
